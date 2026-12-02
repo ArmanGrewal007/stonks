@@ -1,5 +1,5 @@
 {
-  "count": 109,
+  "count": 112,
   "rows": [
     {
       "company_name": "Juniper Green Energy",
@@ -1479,7 +1479,7 @@
       "listing_gain": "330",
       "listing_gain%": "2",
       "source_url": "https://www.moneycontrol.com/ipo/pesticidesagrochemicals/crystalcropprotection/CCP02",
-      "last_updated_ist": "2026-12-01 11:17:15"
+      "last_updated_ist": "2026-12-02 18:35:56"
     },
     {
       "company_name": "Mahanadi Coalfields Ltd",
@@ -1499,7 +1499,7 @@
       "listing_gain": "-220",
       "listing_gain%": "-1",
       "source_url": "https://www.moneycontrol.com/ipo/coal/mahanadicoalfields/MCL11",
-      "last_updated_ist": "2026-12-01 11:17:15"
+      "last_updated_ist": "2026-12-02 18:35:56"
     },
     {
       "company_name": "Foodlink F&B Holdings India Ltd",
@@ -1519,7 +1519,7 @@
       "listing_gain": "",
       "listing_gain%": "",
       "source_url": "https://www.moneycontrol.com/ipo/foodlinkfbholdingsindia/FFH",
-      "last_updated_ist": "2026-12-01 11:17:15"
+      "last_updated_ist": "2026-12-02 18:35:56"
     },
     {
       "company_name": "Matangi Rubber Ltd",
@@ -1535,51 +1535,51 @@
       "invested": "14964",
       "listing_price": "",
       "output": "",
-      "total_subsc": "",
+      "total_subsc": "22",
       "listing_gain": "",
       "listing_gain%": "",
       "source_url": "https://www.moneycontrol.com/ipo/matangirubber/MRL01",
-      "last_updated_ist": "2026-12-01 11:17:15"
+      "last_updated_ist": "2026-12-02 18:35:56"
     },
     {
       "company_name": "Monomark Engineering India Ltd",
       "applied": "",
       "got_ipo": "",
-      "ipo_status": "Upcoming",
+      "ipo_status": "Open",
       "open_date": "Dec 02, 2026",
       "close_date": "Dec 04, 2026",
       "allotment_date": "Dec 07, 2026",
       "listing_date": "Dec 09, 2026",
       "lot_size": "225",
-      "price_band": "60-65",
+      "price_band": "65",
       "invested": "14625",
       "listing_price": "",
       "output": "",
-      "total_subsc": "",
+      "total_subsc": "5",
       "listing_gain": "",
       "listing_gain%": "",
       "source_url": "https://www.moneycontrol.com/ipo/monomarkengineeringindia/MEI06",
-      "last_updated_ist": "2026-12-01 11:17:15"
+      "last_updated_ist": "2026-12-02 18:35:56"
     },
     {
       "company_name": "Swara Baby Products Ltd",
       "applied": "",
       "got_ipo": "",
-      "ipo_status": "Upcoming",
+      "ipo_status": "Open",
       "open_date": "Dec 02, 2026",
       "close_date": "Dec 04, 2026",
       "allotment_date": "Dec 07, 2026",
       "listing_date": "Dec 09, 2026",
       "lot_size": "135",
-      "price_band": "105-111",
+      "price_band": "111",
       "invested": "14985",
       "listing_price": "",
       "output": "",
-      "total_subsc": "",
+      "total_subsc": "0",
       "listing_gain": "",
       "listing_gain%": "",
       "source_url": "https://www.moneycontrol.com/ipo/swarababyproductsltd/SBP05",
-      "last_updated_ist": "2026-12-01 11:17:15"
+      "last_updated_ist": "2026-12-02 18:35:56"
     },
     {
       "company_name": "Encube Ethicals Ltd",
@@ -1599,7 +1599,7 @@
       "listing_gain": "",
       "listing_gain%": "",
       "source_url": "https://www.moneycontrol.com/ipo/encubeethicalsltd/EEL04",
-      "last_updated_ist": "2026-12-01 11:17:15"
+      "last_updated_ist": "2026-12-02 18:35:56"
     },
     {
       "company_name": "Integris Medtech",
@@ -1619,7 +1619,67 @@
       "listing_gain": "",
       "listing_gain%": "",
       "source_url": "https://www.moneycontrol.com/ipo/integrismedtech/IML03",
-      "last_updated_ist": "2026-12-01 11:17:15"
+      "last_updated_ist": "2026-12-02 18:35:56"
+    },
+    {
+      "company_name": "TMC Transformers India Ltd",
+      "applied": "",
+      "got_ipo": "",
+      "ipo_status": "Upcoming",
+      "open_date": "Dec 04, 2026",
+      "close_date": "Dec 08, 2026",
+      "allotment_date": "Dec 09, 2026",
+      "listing_date": "Dec 11, 2026",
+      "lot_size": "23",
+      "price_band": "611-642",
+      "invested": "14766",
+      "listing_price": "",
+      "output": "",
+      "total_subsc": "",
+      "listing_gain": "",
+      "listing_gain%": "",
+      "source_url": "https://www.moneycontrol.com/ipo/tmctransformersindialtd/TTI02",
+      "last_updated_ist": "2026-12-02 18:35:56"
+    },
+    {
+      "company_name": "Travelstack Tech Ltd",
+      "applied": "",
+      "got_ipo": "",
+      "ipo_status": "Upcoming",
+      "open_date": "Dec 04, 2026",
+      "close_date": "Dec 08, 2026",
+      "allotment_date": "Dec 09, 2026",
+      "listing_date": "Dec 11, 2026",
+      "lot_size": "85",
+      "price_band": "166-175",
+      "invested": "14875",
+      "listing_price": "",
+      "output": "",
+      "total_subsc": "",
+      "listing_gain": "",
+      "listing_gain%": "",
+      "source_url": "https://www.moneycontrol.com/ipo/travelstacktechltd/TTL05",
+      "last_updated_ist": "2026-12-02 18:35:56"
+    },
+    {
+      "company_name": "Gujarat Victory Forgings Ltd",
+      "applied": "",
+      "got_ipo": "",
+      "ipo_status": "Upcoming",
+      "open_date": "Dec 07, 2026",
+      "close_date": "Dec 09, 2026",
+      "allotment_date": "Dec 10, 2026",
+      "listing_date": "Dec 14, 2026",
+      "lot_size": "98",
+      "price_band": "142-152",
+      "invested": "14896",
+      "listing_price": "",
+      "output": "",
+      "total_subsc": "",
+      "listing_gain": "",
+      "listing_gain%": "",
+      "source_url": "https://www.moneycontrol.com/ipo/gujaratvictoryforgingsltd/GVFL",
+      "last_updated_ist": "2026-12-02 18:35:56"
     },
     {
       "company_name": "Antala Industries Ltd",
