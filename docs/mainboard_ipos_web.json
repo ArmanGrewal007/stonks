@@ -1879,7 +1879,7 @@
       "listing_gain": "272",
       "listing_gain%": "2",
       "source_url": "https://www.moneycontrol.com/ipo/finance-nbfc/svatantramicrofin/SML11",
-      "last_updated_ist": "2026-12-24 15:54:32"
+      "last_updated_ist": "2026-12-25 16:04:40"
     },
     {
       "company_name": "APPL Containers Ltd",
@@ -1893,13 +1893,13 @@
       "lot_size": "18",
       "price_band": "819",
       "invested": "14742",
-      "listing_price": "",
-      "output": "",
+      "listing_price": "850",
+      "output": "15300",
       "total_subsc": "9",
-      "listing_gain": "",
-      "listing_gain%": "",
+      "listing_gain": "558",
+      "listing_gain%": "4",
       "source_url": "https://www.moneycontrol.com/ipo/engineering-industrial-equipments/applcontainers/ACL11",
-      "last_updated_ist": "2026-12-24 15:54:32"
+      "last_updated_ist": "2026-12-25 16:04:40"
     },
     {
       "company_name": "Carlsberg India Ltd",
@@ -1913,13 +1913,13 @@
       "lot_size": "35",
       "price_band": "425",
       "invested": "14875",
-      "listing_price": "",
-      "output": "",
+      "listing_price": "509",
+      "output": "17815",
       "total_subsc": "65",
-      "listing_gain": "",
-      "listing_gain%": "",
+      "listing_gain": "2940",
+      "listing_gain%": "20",
       "source_url": "https://www.moneycontrol.com/ipo/breweriesdistilleries/carlsbergindia/CIL14",
-      "last_updated_ist": "2026-12-24 15:54:32"
+      "last_updated_ist": "2026-12-25 16:04:40"
     },
     {
       "company_name": "Hotel Polo Towers Ltd",
@@ -1933,13 +1933,13 @@
       "lot_size": "55",
       "price_band": "268",
       "invested": "14740",
-      "listing_price": "",
-      "output": "",
+      "listing_price": "240",
+      "output": "13200",
       "total_subsc": "1",
-      "listing_gain": "",
-      "listing_gain%": "",
+      "listing_gain": "-1540",
+      "listing_gain%": "-10",
       "source_url": "https://www.moneycontrol.com/ipo/hotel-resortrestaurants/hotelpolotowers/HPTL",
-      "last_updated_ist": "2026-12-24 15:54:32"
+      "last_updated_ist": "2026-12-25 16:04:40"
     },
     {
       "company_name": "Ujin Pharma Ltd",
@@ -1953,13 +1953,13 @@
       "lot_size": "90",
       "price_band": "153",
       "invested": "13770",
-      "listing_price": "",
-      "output": "",
+      "listing_price": "166",
+      "output": "14940",
       "total_subsc": "10",
-      "listing_gain": "",
-      "listing_gain%": "",
+      "listing_gain": "1170",
+      "listing_gain%": "8",
       "source_url": "https://www.moneycontrol.com/ipo/trading/ujinpharma/UPL01",
-      "last_updated_ist": "2026-12-24 15:54:32"
+      "last_updated_ist": "2026-12-25 16:04:40"
     },
     {
       "company_name": "Anjali Labtech Ltd",
@@ -1979,7 +1979,7 @@
       "listing_gain": "",
       "listing_gain%": "",
       "source_url": "https://www.moneycontrol.com/ipo/anjalilabtech/ALL07",
-      "last_updated_ist": "2026-12-24 15:54:32"
+      "last_updated_ist": "2026-12-25 16:04:40"
     },
     {
       "company_name": "Neptune Holidays Ltd",
@@ -2005,7 +2005,7 @@
       "company_name": "Krishna Buildspace Ltd",
       "applied": "",
       "got_ipo": "",
-      "ipo_status": "Open",
+      "ipo_status": "Closed",
       "open_date": "Dec 22, 2026",
       "close_date": "Dec 24, 2026",
       "allotment_date": "Dec 28, 2026",
@@ -2015,11 +2015,11 @@
       "invested": "14960",
       "listing_price": "",
       "output": "",
-      "total_subsc": "2",
+      "total_subsc": "7",
       "listing_gain": "",
       "listing_gain%": "",
       "source_url": "https://www.moneycontrol.com/ipo/krishnabuildspace/KBL",
-      "last_updated_ist": "2026-12-24 15:54:32"
+      "last_updated_ist": "2026-12-25 16:04:40"
     },
     {
       "company_name": "Sagar Defence Engineering Ltd",
@@ -2079,7 +2079,7 @@
       "listing_gain": "",
       "listing_gain%": "",
       "source_url": "https://www.moneycontrol.com/ipo/ndrinvittrust/NDRIN22680",
-      "last_updated_ist": "2026-12-24 15:54:32"
+      "last_updated_ist": "2026-12-25 16:04:40"
     },
     {
       "company_name": "Oswal Cables Ltd",
@@ -2099,7 +2099,7 @@
       "listing_gain": "",
       "listing_gain%": "",
       "source_url": "https://www.moneycontrol.com/ipo/oswalcablesltd/OCL04",
-      "last_updated_ist": "2026-12-24 15:54:32"
+      "last_updated_ist": "2026-12-25 16:04:40"
     },
     {
       "company_name": "Shriram Food Industry Ltd",
@@ -2119,7 +2119,7 @@
       "listing_gain": "",
       "listing_gain%": "",
       "source_url": "https://www.moneycontrol.com/ipo/shriramfoodindustryltd/SFIL",
-      "last_updated_ist": "2026-12-24 15:54:32"
+      "last_updated_ist": "2026-12-25 16:04:40"
     },
     {
       "company_name": "Transline Technologies Ltd",
@@ -2139,7 +2139,7 @@
       "listing_gain": "",
       "listing_gain%": "",
       "source_url": "https://www.moneycontrol.com/ipo/translinetechnologies/TTL06",
-      "last_updated_ist": "2026-12-24 15:54:32"
+      "last_updated_ist": "2026-12-25 16:04:40"
     },
     {
       "company_name": "Aditya Creative Ornaments Ltd",
